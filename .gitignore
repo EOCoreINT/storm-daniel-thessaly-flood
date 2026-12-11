@@ -1,0 +1,16 @@
+# Large inputs and intermediate rasters: rebuilt by running the notebook
+data/
+outputs/
+provenance/
+*.part
+
+# Word report drafts and lock files
+report/
+~$*
+.~*
+
+# Python and Jupyter
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/

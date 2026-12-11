@@ -1,0 +1,30 @@
+# Environment for the Storm Daniel (Thessaly 2023) Sentinel-1 case study.
+# Create:  mamba env create -f environment.yml
+# Then:    conda activate thessaly-sar && pip install -e ../pygeofetch   (pygeofetch from source)
+# The exact versions resolved on the run are written by the notebook to environment.lock.txt.
+name: thessaly-sar
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - pandas
+  - rasterio
+  - gdal
+  - geopandas
+  - shapely
+  - pyproj
+  - matplotlib
+  - psutil
+  - pyyaml
+  - httpx
+  - jupyterlab
+  - nbformat
+  - nbclient
+  - nbconvert
+  - ipykernel
+  - markdown
+  - tabulate
+  - weasyprint
+  - pip

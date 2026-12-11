@@ -1,0 +1,458 @@
+{
+ "values": {
+  "pygeofetch_version": {
+   "value": "2.7.3.8",
+   "unit": ""
+  },
+  "python": {
+   "value": "3.14.4",
+   "unit": ""
+  },
+  "capabilities": {
+   "value": [
+    {
+     "tool": "search",
+     "available": true
+    },
+    {
+     "tool": "slice-aware stack",
+     "available": true
+    },
+    {
+     "tool": "download",
+     "available": true
+    },
+    {
+     "tool": "calibration",
+     "available": true
+    },
+    {
+     "tool": "orbit files",
+     "available": true
+    },
+    {
+     "tool": "DEM",
+     "available": true
+    },
+    {
+     "tool": "terrain correction",
+     "available": true
+    },
+    {
+     "tool": "mosaic",
+     "available": true
+    },
+    {
+     "tool": "collocate",
+     "available": true
+    },
+    {
+     "tool": "speckle filter",
+     "available": true
+    },
+    {
+     "tool": "flood map",
+     "available": true
+    },
+    {
+     "tool": "threshold sensitivity",
+     "available": true
+    },
+    {
+     "tool": "masks",
+     "available": true
+    },
+    {
+     "tool": "validation",
+     "available": true
+    },
+    {
+     "tool": "persistence",
+     "available": true
+    },
+    {
+     "tool": "exposure",
+     "available": true
+    }
+   ],
+   "unit": ""
+  },
+  "aoi_km2": {
+   "value": 4771.4,
+   "unit": "km\u00b2"
+  },
+  "_figures": {
+   "value": 9,
+   "unit": ""
+  },
+  "images_found": {
+   "value": 56,
+   "unit": ""
+  },
+  "post_coverage_pct": {
+   "value": 100.0,
+   "unit": "%"
+  },
+  "post_best_slice_pct": {
+   "value": 56.7,
+   "unit": "%"
+  },
+  "downloaded_gb": {
+   "value": 12.72,
+   "unit": "GB"
+  },
+  "calibrated_median_db": {
+   "value": -11.47,
+   "unit": "dB"
+  },
+  "layover_shadow_pct": {
+   "value": 0.08,
+   "unit": "%"
+  },
+  "enl_before": {
+   "value": 2.9,
+   "unit": ""
+  },
+  "enl_after": {
+   "value": 7.3,
+   "unit": ""
+  },
+  "flood_km2": {
+   "value": 386.7,
+   "unit": "km\u00b2"
+  },
+  "unobservable_km2": {
+   "value": 1315.0,
+   "unit": "km\u00b2"
+  },
+  "sensitivity": {
+   "value": [
+    {
+     "family": "change",
+     "method": "fixed -2 dB",
+     "threshold_db": -2.0,
+     "flooded_km2": 467.343,
+     "unobservable_pct": 26.577
+    },
+    {
+     "family": "change",
+     "method": "fixed -3 dB",
+     "threshold_db": -3.0,
+     "flooded_km2": 415.0325,
+     "unobservable_pct": 26.577
+    },
+    {
+     "family": "change",
+     "method": "fixed -4 dB",
+     "threshold_db": -4.0,
+     "flooded_km2": 377.5962,
+     "unobservable_pct": 26.577
+    },
+    {
+     "family": "absolute",
+     "method": "fixed -15 dB",
+     "threshold_db": -15.0,
+     "flooded_km2": 346.319,
+     "unobservable_pct": 26.577
+    },
+    {
+     "family": "absolute",
+     "method": "fixed -17 dB",
+     "threshold_db": -17.0,
+     "flooded_km2": 309.0841,
+     "unobservable_pct": 26.577
+    },
+    {
+     "family": "absolute",
+     "method": "fixed -20 dB",
+     "threshold_db": -20.0,
+     "flooded_km2": 216.0973,
+     "unobservable_pct": 26.577
+    },
+    {
+     "family": "auto",
+     "method": "otsu",
+     "threshold_db": -13.243,
+     "flooded_km2": 352.4004,
+     "unobservable_pct": 26.577
+    },
+    {
+     "family": "auto",
+     "method": "otsu_kstd",
+     "threshold_db": -16.434,
+     "flooded_km2": 321.895,
+     "unobservable_pct": 26.577
+    },
+    {
+     "family": "auto",
+     "method": "ki",
+     "threshold_db": -12.421,
+     "flooded_km2": 343.8359,
+     "unobservable_pct": 26.577
+    },
+    {
+     "family": "auto",
+     "method": "split",
+     "threshold_db": -14.613,
+     "flooded_km2": 350.136,
+     "unobservable_pct": 26.577
+    }
+   ],
+   "unit": ""
+  },
+  "otsu_admissible": {
+   "value": false,
+   "unit": ""
+  },
+  "masks": {
+   "value": [
+    {
+     "mask": "no data",
+     "removed_km2": 0.9259,
+     "removed_pct": 0.019,
+     "cumulative_km2": 0.9259,
+     "cumulative_pct": 0.019
+    },
+    {
+     "mask": "layover/shadow",
+     "removed_km2": 4.2004,
+     "removed_pct": 0.085,
+     "cumulative_km2": 5.112,
+     "cumulative_pct": 0.103
+    },
+    {
+     "mask": "slope > 10\u00b0",
+     "removed_km2": 1313.4501,
+     "removed_pct": 26.547,
+     "cumulative_km2": 1314.2456,
+     "cumulative_pct": 26.563
+    },
+    {
+     "mask": "permanent water",
+     "removed_km2": 325.0108,
+     "removed_pct": 6.569,
+     "cumulative_km2": 1639.0744,
+     "cumulative_pct": 33.128
+    },
+    {
+     "mask": "built-up",
+     "removed_km2": 150.1925,
+     "removed_pct": 3.036,
+     "cumulative_km2": 1781.2006,
+     "cumulative_pct": 36.001
+    },
+    {
+     "mask": "sea",
+     "removed_km2": 323.1586,
+     "removed_pct": 6.532,
+     "cumulative_km2": 1782.262,
+     "cumulative_pct": 36.022
+    },
+    {
+     "mask": "observable",
+     "removed_km2": NaN,
+     "removed_pct": NaN,
+     "cumulative_km2": 3165.3995,
+     "cumulative_pct": 63.978
+    }
+   ],
+   "unit": ""
+  },
+  "ems_products": {
+   "value": [
+    {
+     "area": "Palamas",
+     "product": "EMSR692_AOI02_DEL_PRODUCT_v2",
+     "image_time": "2023-09-10T09:05:00"
+    },
+    {
+     "area": "Larissa",
+     "product": "EMSR692_AOI03_DEL_PRODUCT_v3",
+     "image_time": "2023-09-10T09:05:00"
+    },
+    {
+     "area": "Stefanovikio",
+     "product": "EMSR692_AOI04_DEL_PRODUCT_v2",
+     "image_time": "2023-09-10T10:09:00"
+    },
+    {
+     "area": "Karditsa",
+     "product": "EMSR692_AOI05_DEL_PRODUCT_v2",
+     "image_time": "2023-09-10T09:15:00"
+    }
+   ],
+   "unit": ""
+  },
+  "validation": {
+   "value": [
+    {
+     "reference": "EMS EMSR692",
+     "overall": 0.787,
+     "kappa": 0.497,
+     "precision": 0.927,
+     "recall": 0.471,
+     "F1": 0.624,
+     "IoU": 0.454
+    }
+   ],
+   "unit": ""
+  },
+  "flood_series": {
+   "value": [
+    {
+     "label": "2023-09-07",
+     "water_km2": 386.7282507467866,
+     "unobserved_pct": 26.577499471102595,
+     "event": "Daniel"
+    },
+    {
+     "label": "2023-09-19",
+     "water_km2": 144.3988104224186,
+     "unobserved_pct": 26.572396036261438,
+     "event": "Daniel"
+    },
+    {
+     "label": "2023-10-01",
+     "water_km2": 173.2443773808937,
+     "unobserved_pct": 26.565367639470505,
+     "event": "Elias"
+    },
+    {
+     "label": "2023-10-13",
+     "water_km2": 123.51839053582057,
+     "unobserved_pct": 26.578615641228687,
+     "event": "Elias"
+    }
+   ],
+   "unit": ""
+  },
+  "exposure_regions": {
+   "value": [
+    {
+     "zone": "Magnisia, Sporades",
+     "zone_km2": 760.0255712878021,
+     "mapped_km2": 417.3089222008595,
+     "no_data_km2": 342.71664908694726,
+     "exposed_km2": 14.653128045128698,
+     "exposed_km2_tree_cover": 0.09642119258323195,
+     "exposed_km2_shrubland": 0.018003442009345023,
+     "exposed_km2_grassland": 1.7379583644403,
+     "exposed_km2_cropland": 11.448056767950206,
+     "exposed_km2_built-up": 0.1860406415657497,
+     "exposed_km2_bare__sparse_vegetation": 0.043608559885664026,
+     "exposed_km2_permanent_water_bodies": 0.6945429268661635,
+     "exposed_km2_herbaceous_wetland": 0.4284961498280138,
+     "exposed_fraction_of_mapped": 0.03511338307326159
+    },
+    {
+     "zone": "Larisa",
+     "zone_km2": 3084.324154907659,
+     "mapped_km2": 2257.6202130065944,
+     "no_data_km2": 826.703941901005,
+     "exposed_km2": 111.02871460854614,
+     "exposed_km2_tree_cover": 1.93617829318768,
+     "exposed_km2_shrubland": 0.12245491730467732,
+     "exposed_km2_grassland": 5.520449753507412,
+     "exposed_km2_cropland": 102.13026487039028,
+     "exposed_km2_built-up": 0.16527531585423566,
+     "exposed_km2_bare__sparse_vegetation": 0.2056979407524378,
+     "exposed_km2_permanent_water_bodies": 0.9279874550636736,
+     "exposed_km2_herbaceous_wetland": 0.020406062486497744,
+     "exposed_fraction_of_mapped": 0.04917953603041285
+    },
+    {
+     "zone": "Karditsa, Trikala",
+     "zone_km2": 780.8361628430523,
+     "mapped_km2": 636.6282008699914,
+     "no_data_km2": 144.2079619730498,
+     "exposed_km2": 261.02600579853186,
+     "exposed_km2_tree_cover": 8.525775001020033,
+     "exposed_km2_shrubland": 0.8473030352838226,
+     "exposed_km2_grassland": 11.777326878328497,
+     "exposed_km2_cropland": 237.71235723935428,
+     "exposed_km2_built-up": 1.2823470532754584,
+     "exposed_km2_bare__sparse_vegetation": 0.045626253551905416,
+     "exposed_km2_permanent_water_bodies": 0.8336694197822018,
+     "exposed_km2_herbaceous_wetland": 0.0016009179330132713,
+     "exposed_fraction_of_mapped": 0.41001326275182887
+    }
+   ],
+   "unit": ""
+  },
+  "exposure_features": {
+   "value": [
+    {
+     "layer": "buildings",
+     "geometry": "polygon",
+     "n_features": 15713,
+     "n_exposed": 288,
+     "n_unobserved": 530,
+     "area_km2": 5.035029187579336,
+     "exposed_area_km2": 0.028849090357444464,
+     "length_km": NaN,
+     "exposed_length_km": NaN
+    },
+    {
+     "layer": "main roads",
+     "geometry": "linestring",
+     "n_features": 6075,
+     "n_exposed": 278,
+     "n_unobserved": 388,
+     "area_km2": NaN,
+     "exposed_area_km2": NaN,
+     "length_km": 2846.8355148098485,
+     "exposed_length_km": 94.9210019732148
+    }
+   ],
+   "unit": ""
+  },
+  "checks": {
+   "value": {
+    "pre/post on the same grid": true,
+    "no-data never classified": true,
+    "\u2265 4 threshold methods": true,
+    "every figure saved": true,
+    "no Earth Engine or SNAP used": true
+   },
+   "unit": ""
+  }
+ },
+ "figures": {
+  "study_area": {
+   "n": 1,
+   "caption": "Study area: Greece \u2192 Thessaly \u2192 the area of interest, with the Pineios river and towns (OpenStreetMap)."
+  },
+  "calibration": {
+   "n": 2,
+   "caption": "Calibrated backscatter of one slice, before terrain correction."
+  },
+  "speckle_filter": {
+   "n": 3,
+   "caption": "Speckle filter: ENL 2.9 \u2192 7.3."
+  },
+  "flood_map": {
+   "n": 4,
+   "caption": "Left: change in backscatter (red = darker, blue = brighter). Right: flood classes; grey = no data or excluded."
+  },
+  "sensitivity": {
+   "n": 5,
+   "caption": "Flooded area under each threshold rule."
+  },
+  "validation": {
+   "n": 6,
+   "caption": "Where our flood map and the Copernicus EMS map agree."
+  },
+  "flood_over_time": {
+   "n": 7,
+   "caption": "Left: flooded area per date (Daniel, then Storm Elias). Right: how many images saw each pixel flooded."
+  },
+  "final_map": {
+   "n": 8,
+   "caption": "The final flood map with every layer: Sentinel 1 backscatter after the storm, flood classes, the Copernicus EMS flood outline, the Pineios river, towns and regional units."
+  },
+  "before_after": {
+   "n": 9,
+   "caption": "Sentinel 1 VV before (2023-08-26) and after (2023-09-07) the storm. Dark means calm water. In the colour composite, red is ground that turned into water, black is water on both dates and cyan is ground that got brighter."
+  }
+ }
+}
